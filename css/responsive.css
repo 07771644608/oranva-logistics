@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 /* =========================================================
    ORANVA LOGISTICS
@@ -626,3 +627,633 @@
     }
 
 }
+=======
+
+/* =========================================================
+   ORANVA LOGISTICS
+   Responsive Layout
+   Desktop, Tablet and Mobile
+   ========================================================= */
+
+
+/* ---------- 1. LARGE TABLETS & SMALL LAPTOPS ---------- */
+
+@media (max-width: 1100px) {
+
+    .container {
+        width: min(var(--container), calc(100% - 48px));
+    }
+
+    .header-main__inner {
+        gap: 22px;
+    }
+
+    .primary-navigation {
+        gap: 18px;
+    }
+
+    .primary-navigation__list {
+        gap: 17px;
+    }
+
+    .nav-link {
+        font-size: 11px;
+    }
+
+    .introduction-grid {
+        gap: 55px;
+    }
+
+    .industries-grid,
+    .faq-grid,
+    .contact-grid {
+        gap: 55px;
+    }
+
+    .footer-main {
+        gap: 35px;
+    }
+
+    .tracking-panel {
+        gap: 28px;
+        padding: 32px;
+    }
+
+}
+
+
+/* ---------- 2. TABLET & SMALLER LAPTOPS ---------- */
+
+@media (max-width: 900px) {
+
+    /* Header and mobile navigation */
+
+    .header-main__inner {
+        min-height: 78px;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 0;
+        padding-block: 14px;
+    }
+
+    .menu-toggle {
+        display: block;
+        flex-shrink: 0;
+    }
+
+    .primary-navigation {
+        display: none;
+        width: 100%;
+        flex-basis: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 18px;
+        padding: 22px 0 8px;
+        border-top: 1px solid var(--border);
+        margin-top: 14px;
+    }
+
+    .primary-navigation.is-open {
+        display: flex;
+    }
+
+    .primary-navigation__list {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+    }
+
+    .primary-navigation__list li {
+        width: 100%;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .nav-link {
+        display: block;
+        width: 100%;
+        padding: 13px 4px;
+        font-size: 14px;
+    }
+
+    .nav-link::after {
+        bottom: 5px;
+    }
+
+    .primary-navigation > .button {
+        align-self: flex-start;
+    }
+
+
+    /* Hero */
+
+    .hero-section {
+        min-height: 590px;
+    }
+
+    .hero-section__content {
+        padding-block: 90px 115px;
+    }
+
+    .hero-section h1 {
+        max-width: 650px;
+    }
+
+
+    /* Tracking */
+
+    .tracking-panel {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 30px;
+    }
+
+
+    /* Introduction */
+
+    .introduction-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .introduction-image {
+        min-height: 400px;
+    }
+
+    .introduction-image img {
+        height: 400px;
+    }
+
+    .introduction-image__note {
+        right: -10px;
+    }
+
+
+    /* Services */
+
+    .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .service-card p {
+        min-height: auto;
+    }
+
+
+    /* Industries */
+
+    .industries-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+
+    /* Process */
+
+    .process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px 25px;
+    }
+
+
+    /* FAQ */
+
+    .faq-grid {
+        grid-template-columns: 1fr 1.4fr;
+        gap: 40px;
+    }
+
+
+    /* Contact */
+
+    .contact-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .contact-form-panel {
+        padding: 28px;
+    }
+
+
+    /* Footer */
+
+    .footer-main {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 45px 35px;
+    }
+
+}
+
+
+/* ---------- 3. MOBILE ---------- */
+
+@media (max-width: 600px) {
+
+    html {
+        scroll-padding-top: 80px;
+    }
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .container {
+        width: calc(100% - 36px);
+    }
+
+
+    /* Header */
+
+    .header-top__inner {
+        justify-content: center;
+        text-align: center;
+        padding-block: 8px;
+    }
+
+    .header-top__link {
+        display: none;
+    }
+
+    .header-main__inner {
+        min-height: 70px;
+        padding-block: 12px;
+    }
+
+    .brand {
+        gap: 9px;
+    }
+
+    .brand__symbol {
+        width: 38px;
+        height: 38px;
+        font-size: 22px;
+    }
+
+    .brand__name {
+        font-size: 18px;
+    }
+
+    .brand__descriptor {
+        font-size: 8px;
+    }
+
+    .menu-toggle {
+        width: 42px;
+        height: 42px;
+    }
+
+
+    /* Hero */
+
+    .hero-section {
+        min-height: auto;
+    }
+
+    .hero-section__overlay {
+        background: rgba(10, 25, 43, 0.82);
+    }
+
+    .hero-section__content {
+        padding-block: 75px 95px;
+    }
+
+    .hero-section h1 {
+        font-size: clamp(37px, 10vw, 52px);
+        margin-bottom: 20px;
+    }
+
+    .hero-section__intro {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .hero-section__actions {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-top: 27px;
+    }
+
+    .hero-section__actions .button {
+        width: 100%;
+    }
+
+    .hero-section__caption {
+        margin-top: 45px;
+        font-size: 9px;
+        letter-spacing: 0.1em;
+    }
+
+    .hero-section__index {
+        right: 18px;
+        bottom: 20px;
+        font-size: 9px;
+    }
+
+
+    /* Section spacing */
+
+    .section-padding {
+        padding-block: 65px;
+    }
+
+    .tracking-section,
+    .introduction-section,
+    .services-section,
+    .industries-section,
+    .process-section,
+    .cta-section,
+    .faq-section,
+    .contact-section {
+        padding-top: 65px;
+        padding-bottom: 65px;
+    }
+
+
+    /* Tracking */
+
+    .tracking-section {
+        padding-top: 0;
+        margin-top: -30px;
+    }
+
+    .tracking-panel {
+        gap: 20px;
+        padding: 25px 20px;
+    }
+
+    .tracking-panel__intro h2 {
+        font-size: 26px;
+    }
+
+    .tracking-form__controls {
+        flex-direction: column;
+    }
+
+    .tracking-form input,
+    .tracking-form__controls .button {
+        width: 100%;
+    }
+
+
+    /* Introduction */
+
+    .introduction-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .introduction-image {
+        min-height: 300px;
+    }
+
+    .introduction-image img {
+        height: 300px;
+    }
+
+    .introduction-image__note {
+        right: 10px;
+        bottom: 15px;
+        padding: 12px 14px;
+        font-size: 9px;
+    }
+
+    .introduction-content h2 {
+        font-size: 34px;
+    }
+
+
+    /* Section headings */
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .section-heading--split {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .section-heading h2 {
+        font-size: 34px;
+    }
+
+    .section-heading__description {
+        font-size: 13px;
+    }
+
+
+    /* Services */
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .service-card__image {
+        height: 220px;
+    }
+
+    .service-card__content {
+        padding: 22px;
+    }
+
+    .service-card h3 {
+        font-size: 21px;
+    }
+
+
+    /* Industries */
+
+    .industries-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .industries-content h2 {
+        font-size: 35px;
+    }
+
+    .industry-item {
+        grid-template-columns: 35px 1fr 20px;
+        gap: 10px;
+        min-height: 75px;
+    }
+
+    .industry-item h3 {
+        font-size: 15px;
+    }
+
+
+    /* Process */
+
+    .process-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin-top: 45px;
+    }
+
+    .process-step {
+        padding-top: 20px;
+    }
+
+    .process-step__number {
+        margin-bottom: 18px;
+    }
+
+
+    /* CTA */
+
+    .cta-section {
+        min-height: 380px;
+    }
+
+    .cta-section__content {
+        padding-block: 65px;
+    }
+
+    .cta-section h2 {
+        font-size: 35px;
+    }
+
+    .cta-section__overlay {
+        background: rgba(11, 27, 46, 0.86);
+    }
+
+
+    /* FAQ */
+
+    .faq-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .faq-intro h2 {
+        font-size: 35px;
+    }
+
+    .faq-item summary {
+        min-height: 70px;
+        font-size: 14px;
+    }
+
+
+    /* Contact */
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .contact-content h2 {
+        font-size: 35px;
+    }
+
+    .contact-form-panel {
+        padding: 25px 20px;
+    }
+
+    .contact-form-panel h3 {
+        font-size: 24px;
+    }
+
+
+    /* Footer */
+
+    .footer-main {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding-block: 55px 45px;
+    }
+
+    .footer-bottom {
+        min-height: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 10px;
+        padding-block: 22px;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+}
+
+
+/* ---------- 4. SMALL MOBILE SCREENS ---------- */
+
+@media (max-width: 380px) {
+
+    .container {
+        width: calc(100% - 30px);
+    }
+
+    .brand__name {
+        font-size: 16px;
+    }
+
+    .brand__descriptor {
+        letter-spacing: 0.25em;
+    }
+
+    .hero-section__content {
+        padding-block: 60px 85px;
+    }
+
+    .hero-section h1 {
+        font-size: 36px;
+    }
+
+    .hero-section__intro {
+        font-size: 13px;
+    }
+
+    .tracking-panel {
+        padding: 20px 16px;
+    }
+
+    .tracking-panel__intro h2 {
+        font-size: 23px;
+    }
+
+    .section-heading h2,
+    .introduction-content h2,
+    .industries-content h2,
+    .contact-content h2,
+    .faq-intro h2 {
+        font-size: 30px;
+    }
+
+    .contact-form-panel {
+        padding: 22px 16px;
+    }
+
+    .service-card__content {
+        padding: 20px 17px;
+    }
+
+}
+
+
+/* ---------- 5. ACCESSIBILITY ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+
+}
+>>>>>>> 4f5ebe2744723e9e7932a15362794dbbec1e0acd
