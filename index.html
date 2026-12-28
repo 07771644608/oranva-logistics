@@ -1782,8 +1782,214 @@
 
     </section>
 
+<!-- ================= BOOKING REQUEST ================= -->
+
+<section class="booking-section section-padding" id="booking">
+
+  <div class="container">
+
+    <div class="section-heading section-heading--center">
+      <p class="eyebrow">ARRANGE YOUR SHIPMENT</p>
+
+      <h2>
+        Request a booking.
+        <span>Let's get things moving.</span>
+      </h2>
+
+      <p>
+        Share your shipment details with us. Our team will review
+        your request and contact you to discuss the quotation
+        and arrangements.
+      </p>
+    </div>
+
+    <div class="contact-form-panel booking-form-panel">
+
+      <h3>Shipment booking details</h3>
+
+      <p>
+        Please complete the information below so we can understand
+        your delivery requirements.
+      </p>
+
+      <form id="booking-form">
+
+        <div class="booking-form-grid">
+
+          <div class="form-field">
+            <label for="booking-name">Full name *</label>
+            <input
+              type="text"
+              id="booking-name"
+              name="customer_name"
+              autocomplete="name"
+              maxlength="100"
+              placeholder="Enter your full name"
+              required
+            >
+          </div>
+
+          <div class="form-field">
+            <label for="booking-email">Email address *</label>
+            <input
+              type="email"
+              id="booking-email"
+              name="customer_email"
+              autocomplete="email"
+              maxlength="254"
+              placeholder="Enter your email address"
+              required
+            >
+          </div>
+
+          <div class="form-field">
+            <label for="booking-phone">Phone number *</label>
+            <input
+              type="tel"
+              id="booking-phone"
+              name="customer_phone"
+              autocomplete="tel"
+              maxlength="30"
+              placeholder="Enter your contact number"
+              required
+            >
+          </div>
+
+          <div class="form-field">
+            <label for="booking-service">Service required *</label>
+            <select
+              id="booking-service"
+              name="service_type"
+              required
+            >
+              <option value="">Select a service</option>
+              <option value="Air Cargo">Air Cargo</option>
+              <option value="Sea Cargo">Sea Cargo</option>
+              <option value="Road Transport">Road Transport</option>
+              <option value="UK Parcel Delivery">UK Parcel Delivery</option>
+              <option value="International Courier">International Courier</option>
+              <option value="Freight Forwarding">Freight Forwarding</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="collection-address">Collection address *</label>
+            <textarea
+              id="collection-address"
+              name="collection_address"
+              rows="3"
+              maxlength="1000"
+              placeholder="Enter collection address"
+              required
+            ></textarea>
+          </div>
+
+          <div class="form-field">
+            <label for="delivery-address">Delivery address *</label>
+            <textarea
+              id="delivery-address"
+              name="delivery_address"
+              rows="3"
+              maxlength="1000"
+              placeholder="Enter delivery address"
+              required
+            ></textarea>
+          </div>
+
+          <div class="form-field">
+            <label for="parcel-weight">Approximate weight (kg) *</label>
+            <input
+              type="number"
+              id="parcel-weight"
+              name="parcel_weight"
+              min="0.01"
+              max="100000"
+              step="0.01"
+              placeholder="e.g. 12.5"
+              required
+            >
+          </div>
+
+          <div class="form-field">
+            <label for="parcel-dimensions">Parcel dimensions (cm)</label>
+            <input
+              type="text"
+              id="parcel-dimensions"
+              name="parcel_dimensions"
+              maxlength="100"
+              placeholder="Length × Width × Height"
+            >
+          </div>
+
+          <div class="form-field">
+            <label for="collection-date">Preferred collection date *</label>
+            <input
+              type="date"
+              id="collection-date"
+              name="collection_date"
+              required
+            >
+          </div>
+
+          <div class="form-field">
+            <label for="goods-description">Description of goods *</label>
+            <input
+              type="text"
+              id="goods-description"
+              name="goods_description"
+              maxlength="250"
+              placeholder="Briefly describe the items"
+              required
+            >
+          </div>
+
+          <div class="form-field booking-form-field--full">
+            <label for="booking-instructions">
+              Additional instructions
+            </label>
+            <textarea
+              id="booking-instructions"
+              name="additional_instructions"
+              rows="4"
+              maxlength="2000"
+              placeholder="Any other information about your shipment..."
+            ></textarea>
+          </div>
+
+        </div>
+
+        <button
+          class="button button--primary button--full"
+          type="submit"
+        >
+          Submit Booking Request
+          <span aria-hidden="true">↗</span>
+        </button>
+
+        <p
+          class="form-message"
+          id="booking-message"
+          aria-live="polite"
+        ></p>
+
+        <p class="booking-disclaimer">
+          Submitting this request does not confirm your booking.
+          Our team will contact you to discuss the quotation
+          and confirm the arrangements.
+        </p>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</section>
+
+
 
     <!-- ================= CONTACT ================= -->
+
 
     <section class="contact-section section-padding" id="contact">
 
