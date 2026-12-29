@@ -82,49 +82,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     }
 
-
-    // -----------------------------------------------------
-    // 3. SHIPMENT TRACKING FORM
-    // -----------------------------------------------------
-
-    const trackingForm = document.querySelector("#tracking-form");
-
-    if (trackingForm) {
-
-        trackingForm.addEventListener("submit", (event) => {
-
-            event.preventDefault();
-
-            const trackingInput =
-                document.querySelector("#tracking-number");
-
-            const trackingMessage =
-                document.querySelector("#tracking-message");
-
-            if (!trackingInput || !trackingInput.value.trim()) {
-
-                if (trackingMessage) {
-                    trackingMessage.textContent =
-                        "Please enter your tracking reference.";
-                }
-
-                if (trackingInput) {
-                    trackingInput.focus();
-                }
-
-                return;
-            }
-
-            if (trackingMessage) {
-                trackingMessage.textContent =
-                    "Online tracking is not connected yet. Please contact Oranva for shipment information.";
-            }
-
-        });
-
-    }
-
-
     // -----------------------------------------------------
     // 4. CONTACT FORM VALIDATION
     // -----------------------------------------------------
