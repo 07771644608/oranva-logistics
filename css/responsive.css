@@ -627,7 +627,6 @@
     }
 
 }
-=======
 
 /* =========================================================
    ORANVA LOGISTICS
@@ -1256,4 +1255,44 @@
     }
 
 }
->>>>>>> 4f5ebe2744723e9e7932a15362794dbbec1e0acd
+
+/* ---------- BOOKING FORM RESPONSIVE ---------- */
+
+@media (max-width: 768px) {
+  .booking-section .section-heading {
+    margin-bottom: 35px;
+  }
+
+  .booking-form-panel {
+    padding: 30px;
+  }
+
+  .booking-form-grid {
+    grid-template-columns: 1fr;
+    column-gap: 0;
+  }
+
+  .booking-form-field--full {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .booking-form-panel {
+    padding: 22px 18px;
+  }
+
+  .booking-form-panel h3 {
+    font-size: 23px;
+  }
+
+  .booking-section .section-heading h2 {
+    font-size: 30px;
+  }
+
+  .booking-form-panel .button {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
