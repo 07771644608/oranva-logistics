@@ -83,7 +83,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     // -----------------------------------------------------
-    // 4. CONTACT FORM VALIDATION
+    // 3. CONTACT FORM VALIDATION
     // -----------------------------------------------------
 
     const contactForm = document.querySelector("#contact-form");
